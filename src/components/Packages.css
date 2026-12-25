@@ -1,0 +1,84 @@
+.packages { padding-top: 92px; padding-bottom: 97px; background: #efeee8; }
+.packages.section-wrap { width: 100%; max-width: unset; padding-inline: max(48px, calc((100% - 1180px) / 2)); }
+.packages-heading { max-width: 1180px; margin: 0 auto 38px; }
+.packages-heading h2 span { color: var(--purple); }
+.package-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; max-width: 1180px; margin: auto; }
+.package-card { min-width: 0; position: relative; display: flex; flex-direction: column; padding: 23px 20px 20px; border: 1px solid #e0dfd8; background: #faf9f6; }
+.package-featured { border: 1px solid #7867d0; box-shadow: 0 7px 20px #6555bd12; }
+.featured-ribbon { position: absolute; top: -1px; right: -1px; padding: 7px 10px; color: #fff; background: var(--purple); font-size: 7px; font-weight: 700; letter-spacing: .9px; }
+.package-topline { display: flex; justify-content: space-between; color: #aaa79e; font-size: 9px; }
+.package-tag { padding: 4px 6px; border: 1px solid #e4e2db; font-size: 7px; letter-spacing: .8px; }
+.package-card h3 { margin: 25px 0 7px; font-size: 23px; letter-spacing: -.8px; }
+.package-description { min-height: 64px; margin: 0; color: #7b7972; font-size: 16px; line-height: 1.6; }
+.price { margin-top: 18px; font: 700 32px var(--serif); letter-spacing: -1.2px; }
+.price span { color: #77756f; font: 500 12px Clarkson, Helvetica, sans-serif; letter-spacing: 0; }
+.price-note { margin-top: 3px; color: #77756f; font-size: 12px; }
+.package-card hr { width: 100%; margin: 17px 0 13px; border: 0; border-top: 1px solid #e9e7e0; }
+.package-card ul { display: grid; gap: 11px; margin: 0 0 24px; padding: 0; list-style: none; }
+.package-card li { position: relative; padding-left: 19px; color: #55544f; font-size: 14px; line-height: 1.55; }
+.package-card li:before { content: "✓"; position: absolute; left: 0; color: #748e56; font-weight: 700; }
+.package-card .button { width: 100%; gap: 10px; min-height: 48px; margin-top: auto; padding: 0 9px; font-size: 13px; }
+.button-outline { border-color: #cfcdc5; color: #333139; background: transparent; }
+.button-outline:hover { border-color: var(--ink); background: #f1f0eb; }
+.custom-banner { display: flex; align-items: center; gap: 20px; max-width: 1180px; margin: 24px auto 0; padding: 22px 26px; color: white; background: #29272d; }
+.custom-mark { display: grid; flex: 0 0 43px; place-items: center; width: 43px; height: 43px; border-radius: 50%; color: #47422e; background: var(--lime); font-size: 22px; }
+.custom-banner > div:nth-child(2) { flex: 1; }
+.custom-banner > div:nth-child(2) > span { color: #b7b2c4; font-size: 8px; letter-spacing: 1.4px; }
+.custom-banner h3 { margin: 4px 0; font-size: 19px; font-weight: 600; letter-spacing: -.3px; }
+.custom-banner p { margin: 0; color: #c5c2c8; font-size: 14px; line-height: 1.6; }
+.button-light { flex: 0 0 auto; color: #29272d; background: #f7f6f0; }
+.button-light span { color: #7763d4; }
+.pricing-note { max-width: 1180px; margin: 15px auto 0; color: #828079; font-size: 15px; line-height: 1.6; }
+
+:root:not([data-theme="dark"]) .packages { background: #e5eddf; }
+:root:not([data-theme="dark"]) .package-featured { border-color: #648a61; box-shadow: 0 7px 20px #4f805818; }
+:root:not([data-theme="dark"]) .featured-ribbon { background: #4f8058; }
+:root:not([data-theme="dark"]) .package-card li:before { color: #557b4d; }
+:root:not([data-theme="dark"]) .package-tag { border-color: #bfd0b5; background: #f1f5ed; }
+:root:not([data-theme="dark"]) .custom-banner { background: #34543d; }
+:root:not([data-theme="dark"]) .custom-banner > div:nth-child(2) > span { color: #d5e3cc; }
+:root:not([data-theme="dark"]) .button-outline:hover { border-color: #648f69; background: #edf3e8; }
+
+:root[data-theme="dark"] .packages { background: #29271d; }
+:root[data-theme="dark"] .package-card { border-color: var(--line); background: var(--surface); }
+:root[data-theme="dark"] .package-featured { border-color: var(--purple); box-shadow: 0 7px 20px #00000030; }
+:root[data-theme="dark"] .package-card li,
+:root[data-theme="dark"] .package-description,
+:root[data-theme="dark"] .price-note,
+:root[data-theme="dark"] .pricing-note { color: var(--muted); }
+:root[data-theme="dark"] .package-tag { border-color: #625a3d; background: #393522; }
+:root[data-theme="dark"] .package-card hr { border-color: var(--line); }
+:root[data-theme="dark"] .package-card li:before { color: #e4cd67; }
+:root[data-theme="dark"] .featured-ribbon { color: #211d12; background: #d4b84e; }
+:root[data-theme="dark"] .button-outline { border-color: #625a3d; color: var(--ink); }
+:root[data-theme="dark"] .button-outline:hover { border-color: var(--purple); background: #393522; }
+:root[data-theme="dark"] .custom-banner { background: #16140f; }
+:root[data-theme="dark"] .button-light { color: #211d12; background: #f3dc78; }
+
+@media (min-width: 1400px) {
+  .packages.section-wrap { padding-inline: calc((100% - 1180px) / 2); }
+}
+@media (max-width: 980px) {
+  .packages.section-wrap { padding-inline: 28px; }
+  .package-grid { grid-template-columns: repeat(2, 1fr); }
+  .package-card { min-height: 465px; padding: 23px 24px 20px; }
+  .package-card h3 { font-size: 25px; }
+  .package-description { min-height: unset; }
+  .package-card li { font-size: 14px; }
+}
+@media (max-width: 680px) {
+  .packages { padding-top: 72px; padding-bottom: 68px; }
+  .packages.section-wrap { padding-inline: 20px; }
+  .package-grid { grid-template-columns: 1fr; gap: 12px; }
+  .package-card { min-height: 0; padding: 21px; }
+  .package-card h3 { margin-top: 22px; font-size: 25px; }
+  .package-description { max-width: 300px; }
+  .package-card ul { margin-bottom: 21px; }
+  .custom-banner { align-items: flex-start; flex-wrap: wrap; gap: 13px; padding: 19px; }
+  .custom-mark { flex-basis: 36px; width: 36px; height: 36px; font-size: 18px; }
+  .custom-banner > div:nth-child(2) { width: calc(100% - 52px); flex: 1; }
+  .custom-banner h3 { font-size: 17px; line-height: 1.4; }
+  .custom-banner p { font-size: 14px; line-height: 1.6; }
+  .custom-banner .button { margin-left: 49px; }
+  .pricing-note { font-size: 14px; }
+}
