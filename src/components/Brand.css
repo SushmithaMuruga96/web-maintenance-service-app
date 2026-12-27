@@ -1,6 +1,23 @@
-.brand { display: inline-flex; align-items: center; gap: 9px; }
-.brand-mark { font: 800 29px/1 var(--serif); letter-spacing: -3px; }
-.brand-mark span { color: var(--purple); }
-.brand-name { font-size: 13px; font-weight: 600; letter-spacing: -.3px; }
-.footer-brand .brand-mark { font-size: 23px; }
-.footer-brand .brand-name { font-size: 11px; }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.brand-mark {
+  font: 800 29px/1 var(--serif);
+  letter-spacing: -3px;
+}
+.brand-mark span {
+  color: var(--purple);
+}
+.brand-name {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+.footer-brand .brand-mark {
+  font-size: 23px;
+}
+.footer-brand .brand-name {
+  font-size: 11px;
+}

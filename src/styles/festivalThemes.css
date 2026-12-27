@@ -1,0 +1,177 @@
+/* Shared, configurable festival palettes and artwork treatments. */
+:root[data-festival="ramadan"] {
+  --purple: #276278;
+  --lime: #e6bd60;
+  --button-bg: #183f53;
+  --festival-accent: #d5a744;
+  --festival-deep: #12384b;
+  --festival-mid: #2e7180;
+  --festival-glow: #f0d383;
+}
+:root[data-festival="christmas"] {
+  --purple: #327253;
+  --lime: #e4c66b;
+  --button-bg: #174b38;
+  --festival-accent: #b9414b;
+  --festival-deep: #114734;
+  --festival-mid: #398565;
+  --festival-glow: #f0d783;
+}
+:root[data-festival="newYear"] {
+  --purple: #62478d;
+  --lime: #f0cd6f;
+  --button-bg: #32244f;
+  --festival-accent: #efb94f;
+  --festival-deep: #211b42;
+  --festival-mid: #72529c;
+  --festival-glow: #ffd86b;
+}
+:root[data-festival="uaeFlagDay"] {
+  --purple: #26704f;
+  --lime: #d9b95d;
+  --button-bg: #174d36;
+  --festival-accent: #d44343;
+  --festival-deep: #154b36;
+  --festival-mid: #3a8059;
+  --festival-glow: #f0d78c;
+}
+:root[data-festival="diwali"] {
+  --purple: #a34e25;
+  --lime: #efbc4d;
+  --button-bg: #8b3e2b;
+  --festival-accent: #d96535;
+  --festival-deep: #743222;
+  --festival-mid: #bd682f;
+  --festival-glow: #ffd36e;
+}
+:root[data-festival]:not([data-festival=""]) .hero-art {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 12%, #f6f5f0), color-mix(in srgb, var(--festival-deep) 17%, #f6f5f0));
+}
+:root[data-festival]:not([data-festival=""]) .hero-art:before {
+  background: radial-gradient(circle at 35% 28%, color-mix(in srgb, var(--festival-glow) 42%, #fff) 0 3px, transparent 4px), linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 55%, #fff), color-mix(in srgb, var(--festival-deep) 68%, #fff));
+}
+:root[data-festival]:not([data-festival=""]) .festival-banner {
+  position: absolute;
+  z-index: 3;
+  top: 12px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: min(88%, 340px);
+  min-height: 47px;
+  transform: translateX(-50%);
+  color: var(--festival-deep);
+  font-family: var(--serif);
+  font-size: clamp(14px, 2vw, 19px);
+  font-weight: 700;
+  white-space: nowrap;
+}
+:root[data-festival]:not([data-festival=""]) .festival-symbol {
+  display: inline-block;
+  font-family: sans-serif;
+  font-size: 28px;
+  transform-origin: 50% 85%;
+}
+:root[data-festival]:not([data-festival=""]) .festival-greeting {
+  text-shadow: 0 1px 0 #ffffff9c;
+}
+:root[data-festival]:not([data-festival=""]) .festival-atmosphere {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+:root[data-festival]:not([data-festival=""]) .festival-atmosphere span {
+  position: absolute;
+  color: var(--festival-accent);
+  font-size: 12px;
+  opacity: 0.8;
+  animation: festival-drift 3.2s ease-in-out infinite alternate;
+}
+:root[data-festival]:not([data-festival=""]) .festival-atmosphere span:nth-child(1) { top: 2px; left: 4%; animation-delay: -1s; }
+:root[data-festival]:not([data-festival=""]) .festival-atmosphere span:nth-child(2) { top: 24px; left: 18%; animation-delay: -2.2s; }
+:root[data-festival]:not([data-festival=""]) .festival-atmosphere span:nth-child(3) { top: 1px; right: 12%; animation-delay: -0.6s; }
+:root[data-festival]:not([data-festival=""]) .festival-atmosphere span:nth-child(4) { top: 27px; right: 2%; animation-delay: -1.6s; }
+
+:root[data-festival="ramadan"] .festival-symbol { animation: festival-lantern 2.8s ease-in-out infinite; }
+:root[data-festival="christmas"] .festival-symbol { animation: festival-santa-dance 0.7s ease-in-out infinite alternate; }
+:root[data-festival="newYear"] .festival-symbol { animation: festival-firework 1.5s ease-in-out infinite; }
+:root[data-festival="uaeFlagDay"] .festival-symbol { animation: festival-flag-wave 1.2s ease-in-out infinite alternate; }
+:root[data-festival="diwali"] .festival-symbol { animation: festival-diya 1.1s ease-in-out infinite alternate; }
+
+:root[data-festival]:not([data-festival=""]) .mock-image {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 64%, #fff), var(--festival-deep));
+}
+:root[data-festival]:not([data-festival=""]) .mock-image span {
+  color: var(--festival-glow);
+  background: transparent;
+  font-size: 32px;
+  filter: drop-shadow(0 4px 4px #10221d66);
+}
+:root[data-festival]:not([data-festival=""]) .mock-button { background: var(--festival-accent); }
+:root[data-festival]:not([data-festival=""]) .speed-bars i:nth-child(3n) { background: var(--festival-accent); }
+:root[data-festival]:not([data-festival=""]) .about-photo {
+  background:
+    radial-gradient(circle at 17% 18%, color-mix(in srgb, var(--festival-glow) 78%, transparent) 0 2px, transparent 3px),
+    radial-gradient(circle at 77% 26%, color-mix(in srgb, var(--festival-glow) 78%, transparent) 0 2px, transparent 3px),
+    radial-gradient(circle at 24% 76%, color-mix(in srgb, var(--festival-glow) 78%, transparent) 0 2px, transparent 3px),
+    linear-gradient(145deg, var(--festival-mid), var(--festival-deep));
+}
+:root[data-festival]:not([data-festival=""]) .photo-orbit { background: color-mix(in srgb, var(--festival-mid) 82%, white); }
+:root[data-festival]:not([data-festival=""]) .photo-sticker {
+  color: #fff9ed;
+  background: var(--festival-accent);
+}
+
+:root[data-theme="dark"][data-festival]:not([data-festival=""]) .hero-art {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 28%, #1c1a14), color-mix(in srgb, var(--festival-deep) 55%, #1c1a14));
+}
+:root[data-theme="dark"][data-festival]:not([data-festival=""]) .hero-art:before {
+  background: radial-gradient(circle at 35% 28%, var(--festival-glow) 0 3px, transparent 4px), linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 70%, #1c1a14), var(--festival-deep));
+}
+:root[data-theme="dark"][data-festival]:not([data-festival=""]) .festival-banner { color: #fff5d6; }
+:root[data-theme="dark"][data-festival]:not([data-festival=""]) .festival-greeting { text-shadow: 0 2px 8px #0009; }
+:root[data-theme="dark"][data-festival]:not([data-festival=""]) .about-photo {
+  background:
+    radial-gradient(circle at 17% 18%, color-mix(in srgb, var(--festival-glow) 75%, transparent) 0 2px, transparent 3px),
+    radial-gradient(circle at 77% 26%, color-mix(in srgb, var(--festival-glow) 75%, transparent) 0 2px, transparent 3px),
+    radial-gradient(circle at 24% 76%, color-mix(in srgb, var(--festival-glow) 75%, transparent) 0 2px, transparent 3px),
+    linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 80%, #1c1a14), color-mix(in srgb, var(--festival-deep) 72%, #1c1a14));
+}
+
+@keyframes festival-drift {
+  from { transform: translate3d(0, 4px, 0) rotate(-8deg); opacity: 0.45; }
+  to { transform: translate3d(0, -5px, 0) rotate(10deg); opacity: 1; }
+}
+@keyframes festival-lantern {
+  0%, 100% { transform: rotate(-10deg) translateY(0); }
+  50% { transform: rotate(10deg) translateY(-3px); }
+}
+@keyframes festival-santa-dance {
+  from { transform: rotate(-13deg) translateY(1px); }
+  to { transform: rotate(13deg) translateY(-3px); }
+}
+@keyframes festival-firework {
+  0%, 100% { transform: scale(0.92) rotate(-8deg); filter: brightness(1); }
+  50% { transform: scale(1.13) rotate(8deg); filter: brightness(1.3); }
+}
+@keyframes festival-flag-wave {
+  from { transform: rotate(-7deg) skewY(-4deg); }
+  to { transform: rotate(7deg) skewY(4deg); }
+}
+@keyframes festival-diya {
+  from { transform: scale(0.96) rotate(-4deg); filter: drop-shadow(0 0 2px var(--festival-glow)); }
+  to { transform: scale(1.08) rotate(4deg); filter: drop-shadow(0 0 10px var(--festival-glow)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-festival]:not([data-festival=""]) .festival-symbol,
+  :root[data-festival]:not([data-festival=""]) .festival-atmosphere span {
+    animation: none;
+  }
+}
+:root[data-festival=""] .about-photo { background: #e5eddf; }
+:root[data-festival=""] .photo-orbit { background: #bcd1ac; }
+:root[data-festival=""] .photo-sticker { color: #34313a; background: var(--lime); }
+:root[data-theme="dark"][data-festival=""] .about-photo { background: #29271d; }
+:root[data-theme="dark"][data-festival=""] .photo-orbit { background: #514830; }

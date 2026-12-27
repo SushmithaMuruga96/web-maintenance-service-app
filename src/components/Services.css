@@ -1,29 +1,124 @@
-.services { padding-top: 103px; padding-bottom: 112px; }
-.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
-.service-card { min-height: 280px; position: relative; padding: 25px 26px 23px; border: 1px solid #e5e3dc; background: #faf9f5; }
-.service-icon { display: grid; place-items: center; width: 39px; height: 39px; margin-bottom: 24px; border-radius: 50%; font-size: 17px; }
-.icon-lilac { color: #6351bd; background: #e9e3f7; }.icon-yellow { color: #735c21; background: #f4e8bd; }.icon-mint { color: #486850; background: #dcebd8; }
-.card-number { position: absolute; top: 34px; right: 24px; color: #aaa8a0; font-size: 8px; letter-spacing: 1px; }
-.service-card h3 { margin: 0 0 10px; font-size: 24px; font-weight: 600; letter-spacing: -.7px; line-height: 1.24; }
-.service-card p { max-width: 285px; margin-bottom: 21px; color: #77756f; font-size: 16px; line-height: 1.7; }
-.service-card a { color: #39363e; font-size: 14px; font-weight: 700; }
-.service-card a span { padding-left: 4px; color: #7664d0; font-size: 15px; }
+.services {
+  padding-top: 103px;
+  padding-bottom: 112px;
+}
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.service-card {
+  min-height: 280px;
+  position: relative;
+  padding: 25px 26px 23px;
+  border: 1px solid #e5e3dc;
+  background: #faf9f5;
+}
+.service-icon {
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  margin-bottom: 24px;
+  border-radius: 50%;
+  font-size: 17px;
+}
+.icon-lilac {
+  color: #6351bd;
+  background: #e9e3f7;
+}
+.icon-yellow {
+  color: #735c21;
+  background: #f4e8bd;
+}
+.icon-mint {
+  color: #486850;
+  background: #dcebd8;
+}
+.card-number {
+  position: absolute;
+  top: 34px;
+  right: 24px;
+  color: #aaa8a0;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+.service-card h3 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+  line-height: 1.24;
+}
+.service-card p {
+  max-width: 285px;
+  margin-bottom: 21px;
+  color: #77756f;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.service-card a {
+  color: #39363e;
+  font-size: 14px;
+  font-weight: 700;
+}
+.service-card a span {
+  padding-left: 4px;
+  color: #7664d0;
+  font-size: 15px;
+}
 :root:not([data-theme="dark"]) .icon-lilac,
-:root:not([data-theme="dark"]) .icon-mint { color: #3f7049; background: #dce8d4; }
-:root:not([data-theme="dark"]) .icon-yellow { color: #607d3b; background: #edf2ca; }
-:root:not([data-theme="dark"]) .service-card a span { color: #3f7049; }
-:root[data-theme="dark"] .service-card { border-color: var(--line); background: var(--surface); }
-:root[data-theme="dark"] .service-card p { color: var(--muted); }
-:root[data-theme="dark"] .service-card a { color: var(--ink); }
-:root[data-theme="dark"] .service-card a span { color: #f2cf67; }
+:root:not([data-theme="dark"]) .icon-mint {
+  color: #3f7049;
+  background: #dce8d4;
+}
+:root:not([data-theme="dark"]) .icon-yellow {
+  color: #607d3b;
+  background: #edf2ca;
+}
+:root:not([data-theme="dark"]) .service-card a span {
+  color: #3f7049;
+}
+:root[data-theme="dark"] .service-card {
+  border-color: var(--line);
+  background: var(--surface);
+}
+:root[data-theme="dark"] .service-card p {
+  color: var(--muted);
+}
+:root[data-theme="dark"] .service-card a {
+  color: var(--ink);
+}
+:root[data-theme="dark"] .service-card a span {
+  color: #f2cf67;
+}
 :root[data-theme="dark"] .icon-lilac,
 :root[data-theme="dark"] .icon-yellow,
-:root[data-theme="dark"] .icon-mint { color: #f2cf67; background: #403924; }
+:root[data-theme="dark"] .icon-mint {
+  color: #f2cf67;
+  background: #403924;
+}
 @media (max-width: 680px) {
-  .services { padding-top: 74px; padding-bottom: 76px; }
-  .service-grid { grid-template-columns: 1fr; gap: 10px; }
-  .service-card { min-height: 240px; padding: 21px; }
-  .service-icon { margin-bottom: 18px; }
-  .service-card h3 { font-size: 23px; }
-  .service-card p { margin-bottom: 17px; font-size: 15px; }
+  .services {
+    padding-top: 74px;
+    padding-bottom: 76px;
+  }
+  .service-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .service-card {
+    min-height: 240px;
+    padding: 21px;
+  }
+  .service-icon {
+    margin-bottom: 18px;
+  }
+  .service-card h3 {
+    font-size: 23px;
+  }
+  .service-card p {
+    margin-bottom: 17px;
+    font-size: 15px;
+  }
 }
