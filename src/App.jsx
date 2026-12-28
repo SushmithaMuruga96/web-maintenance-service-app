@@ -10,10 +10,13 @@ import Packages from "./components/Packages.jsx";
 import Process from "./components/Process.jsx";
 import Services from "./components/Services.jsx";
 
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/mbgywlrr";
+
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [selectedPackage, setSelectedPackage] = useState("");
   const [formFeedback, setFormFeedback] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [theme, setTheme] = useState(() => {
     try {
       const savedTheme = localStorage.getItem("theme");
@@ -35,9 +38,29 @@ function App() {
     if (themeColor) themeColor.setAttribute("content", theme === "dark" ? "#1c1a14" : "#e5eddf");
   }, [theme]);
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
-    setFormFeedback("Thanks — your details are validated. Connect an inbox or form service to receive enquiries.");
+    const form = event.currentTarget;
+    setIsSubmitting(true);
+    setFormFeedback("");
+
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form),
+      });
+
+      if (!response.ok) throw new Error("Formspree rejected the submission");
+
+      setFormFeedback("Thanks! Your enquiry has been sent.");
+      form.reset();
+      setSelectedPackage("");
+    } catch {
+      setFormFeedback("Sorry, your enquiry could not be sent. Please try again in a moment.");
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -79,6 +102,7 @@ function App() {
           selectedPackage={selectedPackage}
           onPackageChange={setSelectedPackage}
           formFeedback={formFeedback}
+          isSubmitting={isSubmitting}
           onSubmit={handleSubmit}
         />
       </main>

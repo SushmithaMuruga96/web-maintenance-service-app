@@ -44,6 +44,59 @@
   --festival-mid: #bd682f;
   --festival-glow: #ffd36e;
 }
+
+/* Dark-mode variants keep the festival identity while lifting contrast. */
+:root[data-theme="dark"][data-festival="ramadan"] {
+  --purple: #8bd2e0;
+  --lime: #f4d47a;
+  --button-text: #fff8e7;
+  --button-bg: #285d70;
+  --festival-accent: #f0c45c;
+  --festival-deep: #101f35;
+  --festival-mid: #287184;
+  --festival-glow: #ffe2a0;
+}
+:root[data-theme="dark"][data-festival="christmas"] {
+  --purple: #8ace9c;
+  --lime: #f4d67e;
+  --button-text: #fff8e7;
+  --button-bg: #285d43;
+  --festival-accent: #ef7781;
+  --festival-deep: #0f2f26;
+  --festival-mid: #2a7551;
+  --festival-glow: #ffe29a;
+}
+:root[data-theme="dark"][data-festival="newYear"] {
+  --purple: #d2afff;
+  --lime: #ffe08a;
+  --button-text: #fff8e7;
+  --button-bg: #4d357b;
+  --festival-accent: #ffc85d;
+  --festival-deep: #171327;
+  --festival-mid: #503a7a;
+  --festival-glow: #ffe28e;
+}
+:root[data-theme="dark"][data-festival="uaeFlagDay"] {
+  --purple: #7ee0ad;
+  --lime: #f4d77f;
+  --button-text: #fff8e7;
+  --button-bg: #245c43;
+  --festival-accent: #fa7373;
+  --festival-deep: #102b23;
+  --festival-mid: #236044;
+  --festival-glow: #ffe39b;
+}
+:root[data-theme="dark"][data-festival="diwali"] {
+  --purple: #ffbc85;
+  --lime: #ffda7e;
+  --button-text: #fff8e7;
+  --button-bg: #814023;
+  --festival-accent: #ff9760;
+  --festival-deep: #2b170f;
+  --festival-mid: #92441e;
+  --festival-glow: #ffdf81;
+}
+
 :root[data-festival]:not([data-festival=""]) .hero-art {
   background: linear-gradient(145deg, color-mix(in srgb, var(--festival-mid) 12%, #f6f5f0), color-mix(in srgb, var(--festival-deep) 17%, #f6f5f0));
 }
