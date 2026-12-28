@@ -5,23 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Reliable website maintenance, bug fixes, performance improvements and new website builds by IL Web Works in the UAE."
+      content="IL Web Works provides professional website development, React website development, website maintenance, bug fixes and performance optimisation services in the UAE."
     />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://ilwebworks.vercel.app/" />
     <meta name="theme-color" content="#e5eddf" />
     <script>
       (function () {
         try {
           var saved = localStorage.getItem("theme");
-          var theme = saved === "dark" || saved === "light"
-            ? saved
-            : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          var theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
           document.documentElement.dataset.theme = theme;
         } catch (error) {
           document.documentElement.dataset.theme = "light";
         }
       })();
     </script>
-    <title>IL Web Works — Websites that work beautifully</title>
+    <title>IL Web Works | Website Development & Maintenance UAE</title>
   </head>
   <body>
     <div id="root"></div>
