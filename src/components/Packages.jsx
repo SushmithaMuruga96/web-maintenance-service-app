@@ -14,15 +14,15 @@ function Packages({ onSelectPackage }) {
     <section className="packages section-wrap" id="packages">
       <div className="section-heading packages-heading">
         <div>
-          <div className="eyebrow">STRAIGHTFORWARD SUPPORT</div>
-          <h2>The right care.<br /><span>Clear from the start.</span></h2>
+          <div className="eyebrow">WEBSITE SERVICE PACKAGES</div>
+          <h2>Clear packages.<br /><span>Work you can expect.</span></h2>
         </div>
-        <p>Starting prices in AED for UAE-based clients. Final scope and quote are agreed before work begins.</p>
+        <p>Prices and inclusions are outlined below. Any work beyond the listed scope is discussed and quoted before it begins.</p>
       </div>
       <div className="package-grid">
         {packages.map((item) => (
           <article className={`package-card${item.featured ? " package-featured" : ""}`} key={item.title}>
-            {item.featured && <div className="featured-ribbon">THE ALL-ROUNDER</div>}
+            {item.featured && <div className="featured-ribbon">{item.featuredLabel ?? "MOST POPULAR"}</div>}
             <div className="package-topline"><span>{item.number}</span><span className="package-tag">{item.type}</span></div>
             <h3>{item.title}</h3>
             <p className="package-description">{item.description}</p>
@@ -44,8 +44,7 @@ function Packages({ onSelectPackage }) {
         {packageLink("Custom project", "button button-light")}
       </div>
       <p className="pricing-note">
-        Prices are starting estimates in AED. Final quote depends on access, platform and project scope.
-        Third-party subscriptions, hosting, major backend work and new features are quoted separately.
+        Prices are in AED. Third-party subscriptions, hosting, major backend work and additional features are not included and are quoted separately.
       </p>
     </section>
   );
